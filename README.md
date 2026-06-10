@@ -13,19 +13,6 @@
 
 ---
 
-## 🌐 Connect with me
-
-<p align="left">
-<a href="https://codeforces.com/profile/nearrock" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" height="30" width="40" />
-</a>
-<a href="https://www.leetcode.com/hariom_" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30" width="40" />
-</a>
-</p>
-
----
-
 ## 🛠️ Languages and Tools
 
 <p align="left">
